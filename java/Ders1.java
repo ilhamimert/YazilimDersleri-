@@ -1,0 +1,29 @@
+public class Ders1
+{
+    public static void main(String[] args)
+    {
+       
+        int a=5,b=10;
+        int c=10;
+        b=c/a;
+        System.out.println(a<b);
+         System.out.println(a>b);
+          System.out.println(a<=b);
+           System.out.println(a>=b);
+            System.out.println(a==b);
+             System.out.println(a!=b);
+              System.out.println(".............");
+               System.out.println(b);
+                System.out.println(b++);
+                 System.out.println(b);
+                  System.out.println(++b);
+                   System.out.println(b);
+                    System.out.println(b--);
+                     System.out.println(b);
+                      System.out.println(--b);
+                       System.out.println(b);
+                       
+
+
+    }
+}
