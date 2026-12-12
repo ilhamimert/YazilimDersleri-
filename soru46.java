@@ -33,6 +33,6 @@ public class soru46 {
         }
 
         System.out.println("En yuksek satir toplami: " + enYuksek);
-        System.out.println("Genel ortalama: " + (genelToplam / 25.0));
+        System.out.println("Genel ortalama: " + (genelToplam / 25));
     }
 }
