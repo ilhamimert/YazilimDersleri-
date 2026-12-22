@@ -1,3 +1,4 @@
+// SORU: Sayi tahmin oyunu: Bilgisayar 1-100 arasi bir sayi tutsun, kullanici ipuclariyla (daha buyuk/daha kucuk) bulana kadar tahmin etsin; kacinci tahminde bildigini yazdirin.
 import java.util.Random;
 import java.util.Scanner;
 public class Ders10

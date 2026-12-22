@@ -1,3 +1,4 @@
+// SORU: Kullanicidan bir sayi alin. Bu sayidan kucuk olan cift sayilari yazdirin.
 import java.util.Scanner;
 
 public class Ders8 {

@@ -1,3 +1,4 @@
+// SORU: Kullanicidan 10 tane sayi alip diziye kaydedin. Diziyi kucukten buyuge (bubble sort ile) siralayip ekrana yazdirin.
 import java.util.Scanner;
 
 public class Soru33 {

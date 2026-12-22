@@ -1,3 +1,4 @@
+// SORU: Konsolda iki kisilik XOX (Tic-Tac-Toe) oyunu yazin. 3x3 tahtada oyuncular sirayla X ve O koyar; gecersiz/dolu hucre kontrolu yapilir, kazanan veya beraberlik ilan edilir.
 import java.util.Scanner;
 
 public class Soru45 {

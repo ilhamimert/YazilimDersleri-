@@ -1,3 +1,4 @@
+// SORU: Kullanicidan eleman sayisini alin, diziyi 0-99 arasi rastgele sayilarla doldurun. Dizideki en buyuk ve en kucuk elemani metotlarla bulup yazdirin.
 import java.util.Random;
 import java.util.Scanner;
 

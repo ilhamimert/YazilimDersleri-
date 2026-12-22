@@ -1,7 +1,8 @@
+// SORU: Kullanicidan eleman sayisini alin. Dizi elemanlarini 1-6 arasi rastgele (zar) sayilarla doldurun, bubble sort ile kucukten buyuge siralayip yazdirin.
 import java.util.Random;
 import java.util.Scanner;
 
- 
+public class Ders14 {
     public static void main(String[] args) {
 
         Random r = new Random();
@@ -31,3 +32,4 @@ import java.util.Scanner;
         }
 
     }
+}

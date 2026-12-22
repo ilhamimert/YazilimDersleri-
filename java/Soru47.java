@@ -1,3 +1,4 @@
+// SORU: Kullanicidan 3x3 boyutunda bir matris alin. Matrisin eyer noktasini (kendi satirinda en kucuk, kendi sutununda en buyuk olan eleman) bulun; yoksa 'Eyer noktasi yoktur' yazdirin.
 import java.util.Scanner;
 
 public class Soru47 {

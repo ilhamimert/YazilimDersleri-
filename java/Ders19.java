@@ -1,3 +1,4 @@
+// SORU: Dizideki pozitif veya negatif sayilari, karakter parametresine (p/n) gore tek bir metotla (P_N_yazdir) yazdirin; gecersiz secimde uyari verin.
 public class Ders19 {
     public static void P_N_yazdir(int[] dizi, char tur) {
         if (tur == 'p') {

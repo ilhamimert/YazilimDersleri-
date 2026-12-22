@@ -1,3 +1,4 @@
+// SORU: 4x5 koltuklu bir sinema salonu icin menulu rezervasyon programi yazin: 1-Goruntule, 2-Rezervasyon, 3-Iptal, 4-Istatistik (dolu/bos/doluluk orani), 5-Cikis.
 import java.util.Scanner;
 
 public class Soru50 {

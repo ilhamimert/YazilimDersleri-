@@ -1,3 +1,4 @@
+// SORU: Kullanicidan bir sayi alin. 1 ile bu sayi arasindaki asal sayilari metotla (asalmi) bulup yazdirin.
 import java.util.Scanner;
 
 public class Ders21

@@ -1,3 +1,4 @@
+// SORU: Kullanicidan bir sayi (n) alin. Ic ice for dongusuyle n x n boyutunda X'lerden olusan bir kare cizin.
 import java.util.Scanner;
 public class Ders11
 {

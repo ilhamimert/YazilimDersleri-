@@ -1,3 +1,4 @@
+// SORU: Kullanicidan 3 sayi alin ve metotlar kullanarak (sayiOku, siralaUcSayi, sonucYazdir) en buyuk, ortanca ve en kucuk sayiyi yazdirin.
 import java.util.Scanner;
 
 public class ders15 {

@@ -1,3 +1,4 @@
+// SORU: Kullanicidan bir sayi alin. Bu sayi adedince 1-99 arasi rastgele sayi uretip ekrana yazdirin.
 import java.util.Random;
 import java.util.Scanner;
 

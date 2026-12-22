@@ -1,3 +1,4 @@
+// SORU: Kullanicidan 3x4 boyutunda bir matris alin. Her satirin toplamini yazdirin ve toplami en yuksek olan satiri bulun.
 import java.util.Scanner;
 
 public class Soru37 {

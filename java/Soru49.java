@@ -1,3 +1,4 @@
+// SORU: 5x5 boyutunda bir mayin tarlasi olusturun. 5 mayini rastgele yerlestirin (*), diger hucrelere komsu mayin sayisini yazin ve tarlayi ekrana basin.
 import java.util.Random;
 
 public class Soru49 {

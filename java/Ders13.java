@@ -1,3 +1,4 @@
+// SORU: Kullanicidan eleman sayisini alin, o boyutta bir dizi olusturup elemanlari kullanicidan girin ve diziyi ekrana yazdirin.
 import java.util.Scanner; 
 
 public class Ders13 {

@@ -1,3 +1,4 @@
+// SORU: Kullanicidan 4x4 boyutunda bir matris alin. Matristeki en buyuk degeri ve bu degerin bulundugu satir/sutun konumlarini yazdirin.
 import java.util.Scanner;
 
 public class Soru41 {

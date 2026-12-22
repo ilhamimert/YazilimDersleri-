@@ -1,3 +1,4 @@
+// SORU: 5x5 boyutunda 1-99 arasi rastgele sayilarla dolu bir matris olusturun. Her satirdaki cift sayi adedini, en yuksek satir toplamini ve tum matrisin genel ortalamasini yazdirin.
 import java.util.Random;
 
 public class soru46 {

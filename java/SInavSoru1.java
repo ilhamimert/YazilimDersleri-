@@ -1,3 +1,4 @@
+// SORU: Kullanicidan 3 tane sayi alin. Bu sayilari en buyuk, ortanca ve en kucuk olarak ekrana yazdirin.
 import java.util.Scanner;
 
 public class SInavSoru1 {

@@ -1,3 +1,4 @@
+// SORU: Kullanicidan 3x3 boyutunda bir matris alin. Matrisin sihirli kare olup olmadigini kontrol edin (1-9 arasi sayilar birer kez kullanilmali, tum satir/sutun/kosegen toplamlari 15 olmali).
 import java.util.Scanner;
 
 public class Soru48 {

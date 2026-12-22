@@ -1,3 +1,4 @@
+// SORU: Kullanicidan eleman sayisini alin, diziyi 0-9 arasi rastgele sayilarla doldurun. Aranan sayinin dizide kac kez gectigini metotla (aranan_adet) bulup yazdirin.
 import java.util.Random;
 import java.util.Scanner;
 

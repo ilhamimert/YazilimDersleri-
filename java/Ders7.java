@@ -1,3 +1,4 @@
+// SORU: Kullanicidan bir sayi alin. 0'dan bu sayiya kadar olan sayilarin toplamini hesaplayip yazdirin.
 import java.util.Scanner;
 
 public class Ders7 

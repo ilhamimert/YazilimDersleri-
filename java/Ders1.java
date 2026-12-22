@@ -1,3 +1,4 @@
+// SORU: Karsilastirma operatorlerini (<, >, <=, >=, ==, !=) ve artirma/azaltma operatorlerinin (b++, ++b, b--, --b) calismasini gosteren bir program yazin.
 public class Ders1
 {
     public static void main(String[] args)

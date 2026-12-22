@@ -1,3 +1,4 @@
+// SORU: Kullanicidan 3x3 boyutunda bir matris alin. Matrisin simetrik olup olmadigini (a[i][j] == a[j][i]) kontrol edip sonucu yazdirin.
 import java.util.Scanner;
 
 public class Soru42 {

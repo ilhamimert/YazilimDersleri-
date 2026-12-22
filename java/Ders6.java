@@ -1,3 +1,4 @@
+// SORU: Kullanicidan bir sayi alin. for dongusu ile 1'den bu sayiya kadar olan sayilari yazdirin.
 import java.util.Scanner;
 public class Ders6
 

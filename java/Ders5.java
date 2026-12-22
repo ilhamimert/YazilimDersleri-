@@ -1,3 +1,4 @@
+// SORU: Kullanicidan bir sayi alin. do-while dongusu ile 1'den bu sayiya kadar olan sayilari yazdirin.
 import java.util.Scanner;
 public class Ders5
 

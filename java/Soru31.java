@@ -1,3 +1,4 @@
+// SORU: Kullanicidan 10 tane sayi alip diziye kaydedin. Her farkli sayinin dizide kac kez bulundugunu ekrana yazdirin.
 import java.util.Scanner;
 
 public class Soru31 {

@@ -1,3 +1,4 @@
+// SORU: Kullanicidan bir sayi alin. 1 ile bu sayi arasindaki mukemmel sayilari (kendisi haric bolenlerinin toplami kendisine esit olan sayilar, ornek: 6) bulup yazdirin.
 import java.util.Scanner;
 
 public class Ders23

@@ -1,3 +1,4 @@
+// SORU: Verilen dizideki pozitif sayilari ve negatif sayilari ayri metotlarla (pozitifYazdir, negatifYazdir) listeleyin.
 public class Ders18
 {
     public static void pozitifYazdir(int[]dizi)

@@ -1,3 +1,4 @@
+// SORU: Verilen dizideki pozitif, negatif ve sifir sayilarinin adedini bir metot (sayiSay) ile hesaplayip yazdirin.
 public class Ders17
 {
     public static void sayiSay(int[] dizi)

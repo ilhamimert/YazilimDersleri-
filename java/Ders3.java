@@ -1,3 +1,4 @@
+// SORU: Boy (cm) ve kilo (kg) bilgisinden vucut kitle indeksini hesaplayin; indekse gore Zayif, Normal, Fazla kilolu veya Obez durumunu yazdirin.
 public class Ders3
 {
     public static void main(String[] args)

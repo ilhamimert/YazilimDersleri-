@@ -1,3 +1,4 @@
+// SORU: Kullanicidan 10 tane sayi alip diziye kaydedin. Girilen sayilarin toplamini ve ortalamasini ekrana yazdirin.
 import java.util.Scanner;
 
 public class SinavSoru4 {
